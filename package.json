@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@happy-dom/global-registrator": "^21.0.4",
-    "@types/chrome": "^0.3.4",
+    "@types/chrome": "^0.3.10",
     "@types/webextension-polyfill": "^0.12.6",
     "happy-dom": "^21.0.4",
     "typescript": "^7.0.2",
